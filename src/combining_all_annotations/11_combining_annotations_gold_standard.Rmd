@@ -217,7 +217,7 @@ gs_reporttype_url <- left_join(gs_unique, report_info_join, by = "report_name") 
 
 Load normalization dictionary
 ```{r}
-normalization_dict <- read.csv("../../data/processed/unit_normalization.csv")
+normalization_dict <- read.csv("../../data/processed/unit_normalization/unit_normalization.csv")
 ```
 
 Merge normalized units to dataset

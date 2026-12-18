@@ -104,6 +104,6 @@ unit_dict <- units %>% select(llm_unit, normalized) %>% distinct() %>% rename(un
 
 Save dictionary to use when comparing llm and human annotated values
 ```{r}
-write.csv(unit_dict, "../data/processed/unit_normalization.csv", row.names = FALSE)
+write.csv(unit_dict, "../data/processed/unit_normalization/unit_normalization.csv", row.names = FALSE)
 ```
 
